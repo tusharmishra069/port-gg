@@ -47,7 +47,7 @@ export function Hero() {
             >
               <Button
                 size="lg"
-                className="bg-black text-white hover:bg-black/90 hover:underline rounded-full px-8 py-6 text-base whitespace-nowrap mt-[100px]"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-lg hover:scale-105 transition-all duration-300 rounded-full px-8 py-6 text-base font-medium whitespace-nowrap mt-[100px] border border-white/50 backdrop-blur-sm"
               >
                 Connect with me
                 <ArrowRight className="ml-2 w-5 h-5" />
