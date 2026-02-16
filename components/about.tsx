@@ -13,9 +13,9 @@ export function About() {
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Image Collage - Left Side */}
-          <div className="relative h-[500px]">
+          <div className="relative h-[400px] md:h-[500px]">
             {/* Large image on the left */}
-            <div className="absolute left-0 top-0 w-[55%] h-[70%] overflow-hidden rounded-2xl shadow-lg">
+            <div className="absolute left-0 top-0 w-[55%] h-[65%] md:h-[70%] overflow-hidden rounded-2xl shadow-lg">
               <img
                 src="/about1.jpeg"
                 alt="Kriti speaking at event"
@@ -27,7 +27,7 @@ export function About() {
             </div>
 
             {/* Smaller image on top right */}
-            <div className="absolute right-0 top-[10%] w-[50%] h-[45%] overflow-hidden rounded-2xl shadow-lg border-4 border-white">
+            <div className="absolute right-0 top-[8%] md:top-[10%] w-[50%] h-[40%] md:h-[45%] overflow-hidden rounded-2xl shadow-lg border-4 border-white">
               <img
                 src="/about2.jpeg"
                 alt="Kriti at Google event"
